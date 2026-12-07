@@ -54,6 +54,12 @@
     "url": "https://mmasdeu.github.io/referendum1oct/"
   },
   {
+    "slug": "regleicompas",
+    "title": "regleicompas",
+    "desc": "Geometria plana amb regle i compàs",
+    "url": "https://mmasdeu.github.io/regleicompas/"
+  },
+  {
     "slug": "slideslftcm2023",
     "title": "slideslftcm2023",
     "desc": "Slides for talks at Lean for the Curious Mathematician 2023",
