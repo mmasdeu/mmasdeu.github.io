@@ -30,6 +30,12 @@
     "url": "https://mmasdeu.github.io/formesmodulars/"
   },
   {
+    "slug": "hyperellipticmumford",
+    "title": "hyperellipticmumford",
+    "desc": "Computations with hyperelliptic Mumford curves",
+    "url": "https://mmasdeu.github.io/hyperellipticmumford/"
+  },
+  {
     "slug": "leancraftgame",
     "title": "leancraftgame",
     "desc": "",
